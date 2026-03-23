@@ -10,7 +10,9 @@ shopping-forge packages reusable agent knowledge for grocery shopping workflows.
 
 | Skill | What It Does |
 |-------|-------------|
-| *(coming soon)* | Skills will cover store integration, meal planning, cart building, and order orchestration |
+| `/shop-plan` | Meal-to-list pipeline — dietary preferences → weekly meal plan → deduplicated shopping list |
+| `/shop-store` | Store integration knowledge base — MCP server capabilities, auth flows, rate limits, gotchas |
+| `/shop-cart` | Cart orchestration — maps list to store catalog, bulk-adds via MCP, human reviews before purchase |
 
 ## Guardrails
 

@@ -1,0 +1,30 @@
+{
+  "id": "e9d43ad6-1852-4089-b17c-e493d6cf5d12",
+  "version": "0.1.0",
+  "projectName": "shopping-forge-skills",
+  "created": "2026-03-22",
+  "phase": "scored",
+  "transitions": [
+    {
+      "phase": "research",
+      "date": "2026-03-22"
+    },
+    {
+      "phase": "locked",
+      "date": "2026-03-22",
+      "note": "Criteria weights frozen"
+    },
+    {
+      "phase": "reviewed",
+      "date": "2026-03-22",
+      "note": "Peer review by GPT-5.2 (via PAL)"
+    },
+    {
+      "phase": "scored",
+      "date": "2026-03-22",
+      "note": "Scored candidate: shop-plan"
+    }
+  ],
+  "question": "What skills should shopping-forge build first, in what order, and why?",
+  "context": "shopping-forge is a knowledge forge (skills + templates, no software) for AI-powered grocery shopping. We've completed deep research on: (1) Kroger MCP \u2014 28 tools, OAuth2+PKCE, 10K product calls/day, can't remove from cart; (2) Instacart MCP \u2014 official API only generates links, no cart/checkout, ChatGPT has exclusive first-party integration; (3) HEB texas-grocery-mcp \u2014 Playwright browser automation, slow, bot detection challenges; (4) AI meal planning patterns \u2014 #1 pain point is \"starts from zero every session\", persistent context is the killer feature; (5) Commerce protocols \u2014 ACP is live (Instacart+ChatGPT), UCP has massive coalition, AP2 Intent Mandates are the right model for autonomous grocery. Target area: DFW / 76104 Fort Worth."
+}

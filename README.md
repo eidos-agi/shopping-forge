@@ -25,7 +25,9 @@ It covers the full grocery shopping workflow:
 
 | Skill | What |
 |-------|------|
-| *(coming soon)* | Store integration, meal planning, cart building, order orchestration |
+| `/shop-plan` | Meal-to-list pipeline — preferences → meal plan → shopping list |
+| `/shop-store` | Store integration knowledge — capabilities, auth, rate limits, gotchas per store |
+| `/shop-cart` | Cart orchestration — search products, match, bulk-add, human review |
 
 ## Usage
 
